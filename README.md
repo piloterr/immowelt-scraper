@@ -85,8 +85,8 @@ type ImmoweltProperty = {
   id?: string;
   tags?: {
     is_new?: boolean;
-    has3_d_visit?: boolean;
     is_exclusive?: boolean;
+    has_virtual_tour?: boolean;
     has_brokerage_fee?: boolean;
   };
   brand?: string;
@@ -267,8 +267,8 @@ Example response from the API reference, abridged — real values depend on the 
   "id": "26UBAUCV6EY5",
   "tags": {
     "is_new": true,
-    "has3_d_visit": true,
     "is_exclusive": false,
+    "has_virtual_tour": true,
     "has_brokerage_fee": false
   },
   "brand": "immowelt",
@@ -545,8 +545,8 @@ Example response from the API reference, abridged — real values depend on the 
 | `id` | string |  |
 | `tags` | object |  |
 | `tags.is_new` | boolean |  |
-| `tags.has3_d_visit` | boolean |  |
 | `tags.is_exclusive` | boolean |  |
+| `tags.has_virtual_tour` | boolean |  |
 | `tags.has_brokerage_fee` | boolean |  |
 | `brand` | string |  |
 | `sections` | object |  |
@@ -611,8 +611,8 @@ type ImmoweltSearch = {
     url?: string;
     tags?: {
       is_new?: boolean;
-      has3_d_visit?: boolean;
       is_exclusive?: boolean;
+      has_virtual_tour?: boolean;
       has_brokerage_fee?: boolean;
     };
     type?: string;
@@ -751,8 +751,8 @@ Example response from the API reference, abridged — real values depend on the 
       "url": "https://www.immowelt.de/expose/b4a08c88-83bf-46b0-a5a5-9a2c91051737",
       "tags": {
         "is_new": false,
-        "has3_d_visit": false,
         "is_exclusive": false,
+        "has_virtual_tour": false,
         "has_brokerage_fee": false
       },
       "type": "PROFESSIONAL",
@@ -864,8 +864,8 @@ Example response from the API reference, abridged — real values depend on the 
       "url": "https://www.immowelt.de/expose/1066aba8-b3c0-43ef-a688-1ce257f0ee11",
       "tags": {
         "is_new": true,
-        "has3_d_visit": false,
         "is_exclusive": false,
+        "has_virtual_tour": false,
         "has_brokerage_fee": false
       },
       "type": "PROFESSIONAL",
@@ -1057,7 +1057,7 @@ Credits per call: `/v2/immowelt/property` **1**, `/v2/immowelt/search` **1**. Se
 
 ### What data does the Immowelt API return?
 
-Each endpoint returns structured JSON: **Immowelt Property** — `id`, `tags`, `tags.is_new`, `tags.has3_d_visit`, `tags.is_exclusive`, `tags.has_brokerage_fee`; **Immowelt Search** — `results[]`, `results[].id`, `results[].cps`, `results[].url`, `results[].tags`, `results[].type`.
+Each endpoint returns structured JSON: **Immowelt Property** — `id`, `tags`, `tags.is_new`, `tags.is_exclusive`, `tags.has_virtual_tour`, `tags.has_brokerage_fee`; **Immowelt Search** — `results[]`, `results[].id`, `results[].cps`, `results[].url`, `results[].tags`, `results[].type`.
 
 ### Which languages are supported?
 
@@ -1084,9 +1084,9 @@ Use Piloterr from your own language with a typed client:
 - [Apartments Scraper API](https://github.com/piloterr/apartments-scraper)
 - [Argenprop Scraper API](https://github.com/piloterr/argenprop-scraper)
 - [Centris Scraper API](https://github.com/piloterr/centris-scraper)
+- [Domain.com.au Scraper API](https://github.com/piloterr/domaincomau-scraper)
 - [Fotocasa Scraper API](https://github.com/piloterr/fotocasa-scraper)
 - [Funda Scraper API](https://github.com/piloterr/funda-scraper)
-- [Homestra Scraper API](https://github.com/piloterr/homestra-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
