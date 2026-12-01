@@ -15,7 +15,7 @@ Use it for property price monitoring, market analytics, investment sourcing or r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Immowelt Property API](#immowelt-property-api) | `/v2/immowelt/property` | 1 | Extract full property details from an Immowelt listing URL, including price, specs, photo gallery, energy certificate, location, and contact data. |
+| [Immowelt Property API](#immowelt-property-api) | `/v2/immowelt/property` | 2 | Extract full property details from an Immowelt listing URL, including price, specs, photo gallery, energy certificate, location, and contact data. |
 | [Immowelt Search API](#immowelt-search-api) | `/v2/immowelt/search` | 1 | Search Immowelt listings from a search URL and retrieve prices, specs, photos, agency info, and pagination. |
 
 ## Table of contents
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Extract full property details from an Immowelt listing URL, including price, specs, photo gallery, energy certificate, location, and contact data.
 
-`GET | POST https://api.piloterr.com/v2/immowelt/property` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/immowelt/property` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -1053,7 +1053,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/immowelt/property` **1**, `/v2/immowelt/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/immowelt/property` **2**, `/v2/immowelt/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Immowelt API return?
 
